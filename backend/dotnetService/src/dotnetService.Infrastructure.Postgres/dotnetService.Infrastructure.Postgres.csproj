@@ -3,4 +3,7 @@
     <ProjectReference Include="../dotnetService.Core/dotnetService.Core.csproj" />
     <ProjectReference Include="../dotnetService.Domain/dotnetService.Domain.csproj" />
   </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Npgsql.EntityFrameworkCore.PostgreSQL" />
+  </ItemGroup>
 </Project>
