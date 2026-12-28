@@ -1,11 +1,14 @@
 using System.Diagnostics.Contracts;
 using System.Dynamic;
 
-namespace DotnetService.Domain;
+namespace dotnetService.Domain;
 
 public class DepartmentPosition
 {
-
+    private DepartmentPosition()
+    {
+        
+    }
     public DepartmentPosition(Guid id, Guid departmentId, Guid positionid)
     {
         Id = id;

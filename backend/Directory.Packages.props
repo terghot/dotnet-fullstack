@@ -6,6 +6,8 @@
   <ItemGroup>
     <!-- Существующая ссылка -->
     <PackageVersion Include="Microsoft.AspNetCore.OpenApi" Version="10.0.14" />
+    <PackageVersion Include="Microsoft.EntityFrameworkCore.Design" Version="10.0.4" />
+    <PackageVersion Include="Npgsql.EntityFrameworkCore.PostgreSQL" Version="10.0.4" />
     <PackageVersion Include="Scalar.AspNetCore" Version="2.18.6" />
     <!-- Добавьте недостающие пакеты с актуальными версиями -->
     <PackageVersion Include="Roslynator.Analyzers" Version="4.15.0" />
