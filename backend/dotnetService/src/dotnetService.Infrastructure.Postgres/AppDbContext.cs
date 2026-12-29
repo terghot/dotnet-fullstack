@@ -1,3 +1,4 @@
+using dotnetService.Domain;
 using Microsoft.EntityFrameworkCore;
 
 namespace dotnetService.Infrastructure.Postgres;
@@ -9,10 +10,15 @@ public class AppDbContext : DbContext
      {
           _connectionString = connectionString;
      }
-    protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
-    {
-          base.OnConfiguring(optionsBuilder);
-
+     protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
+     {
           optionsBuilder.UseNpgsql(_connectionString);
+     }
+    protected override void OnModelCreating(ModelBuilder modelBuilder)
+    {
+          modelBuilder.Entity<DepartmentLocation>().HasKey(dl => dl.Id);
+          modelBuilder.ApplyConfigurationsFromAssembly(typeof(AppDbContext).Assembly);
     }
+
+
 }

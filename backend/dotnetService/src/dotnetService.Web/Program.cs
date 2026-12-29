@@ -1,3 +1,4 @@
+using dotnetService.Infrastructure.Postgres;
 using Scalar.AspNetCore;
 
 var builder = WebApplication.CreateBuilder(args);
@@ -7,6 +8,9 @@ builder.Services.AddOpenApi();
 builder.Services.AddControllers();
 
 builder.Services.AddHealthChecks();
+
+builder.Services.AddScoped<AppDbContext>(_ =>
+       new AppDbContext(builder.Configuration.GetConnectionString("Department_service_db")!)); 
 
 var app = builder.Build();
 
