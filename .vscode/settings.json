@@ -1,0 +1,15 @@
+{
+    "workbench.iconTheme": "material-icon-theme",
+
+    "explorer.compactFolders": false,
+    "explorer.decorations.colors": false,
+    "explorer.decorations.badges": false,
+
+    "git.decorations.enabled": false,
+
+    "files.exclude": {
+        "**/bin": true,
+        "**/obj": true,
+        "**/.vs": true
+    }
+}

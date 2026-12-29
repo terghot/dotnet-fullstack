@@ -1,0 +1,20 @@
+{
+  "version": "2.0.0",
+  "tasks": [{
+    "label": "EF Core: создать миграцию PostgreSQL",
+    "type": "process",
+    "command": "dotnet",
+    "options": { "cwd": "${workspaceFolder}/backend/dotnetService" },
+    "args": [
+      "ef", "migrations", "add", "${input:migrationName}",
+      "--project", "src/dotnetService.Infrastructure.Postgres",
+      "--startup-project", "src/dotnetService.Web"
+    ],
+    "problemMatcher": "$msCompile"
+  }],
+  "inputs": [{
+    "id": "migrationName",
+    "type": "promptString",
+    "description": "Имя новой миграции, например AddDepartmentCode"
+  }]
+}
